@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="لمسة تصميم | تواصل معي">
+    <title>تواصل معي | لمسة تصميم</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@500;600;700&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <nav class="nav">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="images/logo.png" alt="Lamsa Design Logo" class="logo-img">
+                <span class="logo-text">Lamsa Design</span>
+            </div>
+            <button class="menu-toggle" id="menu-toggle" aria-label="فتح القائمة">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="works.html">معرض الأعمال</a></li>
+                <li><a href="about.html">عني</a></li>
+                <li><a href="packages.html">الباقات</a></li>
+                <li><a href="contact.html">تواصل معي</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <div class="container page-hero-content">
+            <div class="breadcrumb"><a href="index.html">الرئيسية</a> / تواصل معي</div>
+            <h1 class="page-hero-title">يلا نبدأ مشروعك</h1>
+            <p class="page-hero-subtitle">املأ الفورم وهتوصلك تفاصيل طلبك مباشرة على الواتساب</p>
+        </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <form class="contact-form reveal" id="contactForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">الاسم *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">الإيميل *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="brand">اسم البراند</label>
+                    <input type="text" id="brand" name="brand">
+                </div>
+
+                <div class="form-group">
+                    <label>نوع الخدمة</label>
+                    <div class="checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="platform" value="logo">
+                            <span>تصميم شعار</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="platform" value="social">
+                            <span>تصميمات سوشيال ميديا</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="platform" value="print">
+                            <span>مطبوعات</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="platform" value="banner">
+                            <span>تصميم بانر</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>حجم المشروع</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="content-type" value="short-form">
+                            <span>مشروع صغير (تصميم واحد)</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="content-type" value="long-form">
+                            <span>مشروع متوسط</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="content-type" value="both">
+                            <span>مشروع كبير (حملة متكاملة)</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">تفاصيل المشروع</label>
+                    <textarea id="message" name="message" rows="6"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-submit">إرسال</button>
+            </form>
+            <div id="formSuccess" class="form-success" role="status" aria-live="polite" hidden>
+                <i class="fas fa-circle-check"></i>
+                <span>تم استلام طلبك بنجاح، وهنراجع التفاصيل ونتواصل معاك قريبًا.</span>
+            </div>
+
+            <div class="contact-direct reveal">
+                <a href="https://wa.me/201016659333" target="_blank">01016659333</a>
+            </div>
+        </div>
+    </section>
+
+    <div class="ink-divider">
+        <svg viewBox="0 0 400 28" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+                <linearGradient id="inkGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#ff8f00"/>
+                    <stop offset="35%" stop-color="#ff3d5f"/>
+                    <stop offset="65%" stop-color="#9e33f6"/>
+                    <stop offset="100%" stop-color="#2e77e8"/>
+                </linearGradient>
+            </defs>
+            <path d="M6,14 C60,2 100,26 160,14 C220,2 260,26 320,14 C350,8 370,18 394,12"/>
+        </svg>
+    </div>
+
+    <section class="section testimonials-section">
+        <div class="container">
+            <h2 class="section-title reveal">آراء العملاء</h2>
+            <div class="testimonials-grid" data-reveal-group>
+                <article class="testimonial-card">
+                    <p class="testimonial-quote">"تجربه رائعة وتعامل احترافي، أنصح بالعمل معه بشدة"</p>
+                    <div class="testimonial-auther">
+                        <strong>Esam Kmal</strong>
+                        <span>صاحب بن العميد مصر</span>
+                    </div>
+                </article>
+                <article class="testimonial-card">
+                    <p class="testimonial-quote">"أفضل تصميم هوية بصرية تعاملت معها، دقة في المواعيد وإبداع في تنفيذ التفاصيل"</p>
+                    <div class="testimonial-auther">
+                        <strong>Asmaa Ahmad</strong>
+                        <span>عميل مستقل</span>
+                    </div>
+                </article>
+                <article class="testimonial-card">
+                    <p class="testimonial-quote">"عمل رائع في تصميم واجهة المتجر، التصميم عصري وسهل الاستخدام مما ساهم في تحسين تجربة عملائي وزيادة مبيعاتي"</p>
+                    <div class="testimonial-auther">
+                        <strong>Mahmood Ali</strong>
+                        <span>صاحب متجر إلكتروني</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Loai Esam. Graphic Designer.</p>
+            <div class="footer-social">
+                <a href="https://www.facebook.com/share/1Vx6s2FPFH/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                <a href="https://wa.me/201016659333" target="_blank" rel="noopener noreferrer" aria-label="Whatsapp"><i class="fab fa-whatsapp"></i></a>
+                <a href="https://www.instagram.com/lamsa__112?igsh=MXA4a2E0YXE3N2ZzZg==" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+    <a href="https://wa.me/201016659333" class="floating-whatsapp" aria-label="تواصل عبر واتساب">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+</body>
+</html>

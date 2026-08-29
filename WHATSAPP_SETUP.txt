@@ -1,0 +1,19 @@
+LAMSA DESIGN - WhatsApp Form Setup
+
+The contact form now redirects the visitor directly to WhatsApp with a ready-made
+message containing the information entered in the form:
+- Name
+- Email
+- Brand name
+- Selected services
+- Project size
+- Project details
+- Selected package (when the page was opened with a package parameter)
+
+WhatsApp recipient:
+201016659333
+
+No PHP, WhatsApp API, access token, or server-side setup is required for this flow.
+
+Package buttons on packages.html also open WhatsApp directly with the selected
+package name and price.
